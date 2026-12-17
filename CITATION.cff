@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "hyperuniform2D: generator of stealthy hyperuniform patterns in two dimensions"
+abstract: >-
+  C++20 program that generates stealthy hyperuniform binary patterns on a periodic lattice by Metropolis
+  simulated annealing of an energy built from the structure factor S(k), with optional mode weights, and
+  point patterns in the continuum by L-BFGS minimization of the same energy. Includes scripts that verify
+  the patterns (structure factor, number variance, hyperuniformity index).
+authors:
+  - given-names: C. Manuel
+    family-names: Carlevaro
+    orcid: "https://orcid.org/0000-0003-3528-7614"
+    affiliation: "Instituto de Física de Líquidos y Sistemas Biológicos (CONICET - UNLP); Centro de Investigación en Mecánica Experimental y Computacional (UTN - FRLP)"
+    website: "https://carlevaro.ar/"
+repository-code: "https://github.com/manuxch/hyperuniform2D"
+license: MIT
+version: 2.1.0
+date-released: "2026-10-17"
+keywords:
+  - hyperuniformity
+  - stealthy hyperuniform patterns
+  - simulated annealing
+  - structure factor
+  - disordered materials
