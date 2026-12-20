@@ -1,5 +1,7 @@
 # Hyperuniform2D
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25459186.svg)](https://doi.org/10.5281/zenodo.25459186)
+
 **Version 2.2.0** — see [CHANGELOG.md](CHANGELOG.md).
 
 Generator of stealthy hyperuniform patterns in two dimensions, on a lattice or in the continuum
